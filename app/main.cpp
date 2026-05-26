@@ -977,7 +977,7 @@ int main(int argc, char *argv[])
 
     switch (commandLineParserResult) {
     case GlobalCommandLineParser::NormalStartRequested:
-        initialView = "qrc:/gui/PcView.qml";
+        initialView = "qrc:/gui/CoupleCastLandingView.qml";
         break;
     case GlobalCommandLineParser::StreamRequested:
         {
